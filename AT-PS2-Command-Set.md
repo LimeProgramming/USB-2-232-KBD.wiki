@@ -1,4 +1,3 @@
-
 The biggest difference between AT and XT keyboards is that the host can talk to the AT keyboard using bidirectional serial clock and data lines. 
 Now that the host can talk to the keyboard; they used that to implement a short list of functions that was later expanded upon with PS/2 keyboards. 
 
@@ -27,4 +26,4 @@ Here is a list of the command set commands and whether or not they are supported
 | 0xF2 | **Read ID** (PS/2 keyboards)<br/>The keyboard responds by sending a two-byte device ID of 0xAB, 0x83. | :heavy_check_mark: |
 | 0xF0 | **Set Scan Code Set** (PS/2 keyboards)<br/>Host follows this command with one argument byte, that specifies which scan code set the keyboard should use. This argument byte may be 0x01, 0x02, or 0x03 to select scan code set 1, 2, or 3, respectively. You can get the current scan code set from the keyboard by sending this command with 0x00 as the argument byte. | :heavy_check_mark: |
 | 0xEE | **Echo**<br/>The keyboard responds with "Echo" (0xEE).  |  :heavy_check_mark:  |
-| 0xED | **Set/Reset LEDs**<br/>The host follows this command with one argument byte, that specifies the state of the keyboard's Num Lock, Caps Lock, and Scroll Lock LEDs. This argument byte is defined as follows: |  :heavy_check_mark:  |
+| 0xED | **Set/Reset LEDs**<br/>The host follows this command with one argument byte, that specifies the state of the keyboard's Num Lock, Caps Lock, and Scroll Lock LEDs. This argument byte is defined as follows: <br/> <table><thead> <tr> <th>RSVD</th><th>RSVD</th><th>RSVD</th><th>RSVD</th><th>RSVD</th><th>Caps Lock</th><th>Num Lock</th><th>Scroll Lock</th></tr></thead> <tbody><tr><td>0b</td><td>0b</td><td>0b</td><td>0b</td><td>0b</td><td>1b or 0b</td><td>1b or 0b</td><td>1b or 0b</td></tr></tbody></table> | :heavy_check_mark:  |
