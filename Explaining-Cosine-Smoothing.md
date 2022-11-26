@@ -1,0 +1,1 @@
+ <img align="center" alt="ASSEMBLED_ADAPTER" width="800px" src="https://raw.githubusercontent.com/LimeProgramming/USB-2-232-KBD/dev/images/cosine%20smoothing%20chart.png"/>
