@@ -4,9 +4,9 @@ There are two primary ways of editing the mouse settings of the USB-2-232-KBD
 
 
 ### Dip Switches
-The PCB may have DIP switches available to the user, or potentially a pin header with jumpers. While not super configurable they do give quick access to some handy setting while the adapter is powered on or off. The state of these DIP switches or jumpers is stored in the picos flash memory, which lets the adapter to know if the settings have been changed while the adapter was powered off.
+The PCB may have DIP switches available to the user, or potentally a pin header with jumpers. While not super configurable they do give quick access to some handy setting while the adapter is powered on or off. The state of these DIP switches or jumpers is stored in the picos flash memory, which lets the adapter to know if the settings have been changed while the adapter was powered off.
 The adapter will apply the newest changed setting only, so for example:
-If configured the mouse to be a MS Wheel Mouse **then** change it to a 2 button MS Mouse using the serial terminal, the adapter will **not** switch back to an MS Wheel mouse on the next reboot, it will ignore *that specific* DIP switch setting until the user changes the state of the DIP Switch.
+If configured the mouse to be a MS Wheel Mouse **then** change it to a 2 button MS Mouse using the serial terminal, the adapter will **not** switch back to an MS Wheel mouse on the next reboot, it will ignore *that spesific* DIP switch setting until the user changes the state of the DIP Switch.
 
 | Num | Setting |
 |:--:|:--:|
@@ -20,8 +20,8 @@ If configured the mouse to be a MS Wheel Mouse **then** change it to a 2 button 
 ### Serial Terminal
 ![serial terminal gif](https://raw.githubusercontent.com/LimeProgramming/USB-serial-mouse-adapter/main/images/serial_term.gif)
 
-Any and all variants of the PCB should support being configured via serial terminal. The serial terminal allows for more advanced configuration of the adapter and a finer degree of control over the movement modifiers.
-The serial terminal has been translated to German, images available in both German and English as default langue.
+Any and all varients of the PCB should support being configured via serial terminal. The serial terminal allows for more advanced configuration of the adapter and a finer degree of control over the movement modifiers.
+The serial terminal has been translated to German, images available in both German and English as default langauge.
 
 ### Serial Terminal Options
 + Mouse Travel
@@ -46,7 +46,7 @@ The serial terminal has been translated to German, images available in both Germ
         + Coast 
                 | Send the mouse movement incrementally (Slippy)
     + Cosine Smoothing
-            | Makes the cursor proportionally less sensitive at high speeds, leaving the movement mostly one to one at low speeds
+            | Makes the cursor proportionally less sensitive at high speeds, leaving the movement mostly one to one at low speeds. [See Cosine Smoothing Explained](https://github.com/LimeProgramming/USB-2-232-KBD/wiki/Explaining-Cosine-Smoothing "See Cosine Smoothing Explained")
 
 + Mouse Buttons
     + List Config
@@ -87,8 +87,8 @@ Parity: None
 Flow Control: None
 ```
 #### Method 2: Mini-USB
-You can also connect to the adapter using a micro usb cable and a serial terminal program (like putty). The PCB includes a CH340N UART to USB chip onboard, this gives the user access to the same serial terminal but in a more convenient and quicker format. Just like with the serial terminal available over com, connect to the CH340N and tap the enter key.
-**Important Note:** For the USB-2-232-KBD, make sure you don't have the KBDPWR header populated if you're connecting the adapter to your retro PC by din and a different computer via Mini or micro USB. You risk back feeding either computer power which ***risks damaging something***, the built in poly fuse should prevent this but don't count on it please.
+You can also connect to the adapter using a micro usb cable and a serial terminal program (like putty). The PCB includes a CH340N UART to USB chip onboard, this gives the user access to the same serial terminal but in a more convienent and quicker format. Just like with the serial terminal available over com, connect to the CH340N and tap the enter key.
+**Important Note:** For the USB-2-232-KBD, make sure you don't have the KBDPWR header populated if you're connecting the adapter to your retro PC by din and a different computer via Mini or micro USB. You risk backfeeding either computer power which ***risks damaging something***, the built in poly fuse should prevent this but don't count on it please.
 ```
 Baud Rate: 115200
 Data Bits: 8
